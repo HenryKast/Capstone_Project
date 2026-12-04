@@ -1231,24 +1231,24 @@ season,as_of_week,team_id,team_name,wins_to_date,points_to_date,sim_wins_mean,pl
 2026,5,10,Halal Lamb with No Rice Cart,3.0,628.98,6.649,0.481,0.0415,6.3645
 2026,6,1,The art of losing by Bishop,4.0,801.6,7.787,0.822,0.0985,4.3865
 2026,6,2,Critical Chase Theory,4.0,691.7,6.6915,0.4105,0.0125,6.8825
-2026,6,3,Fumble Prime Factory (RIP PC),3.0,741.5799999999999,6.3475,0.426,0.0425,6.4805
+2026,6,3,Fumble Prime Factory (RIP PC),3.0,741.5799999999999,6.349,0.426,0.0425,6.4785
 2026,6,4,BowToTheGibber,4.0,837.3000000000001,9.3485,0.991,0.3175,1.964
 2026,6,5,Love Thy Nabers,3.0,719.32,7.589,0.792,0.2095,4.1675
-2026,6,6,Moore McCaffrican Ladds,4.0,741.4,8.148,0.8565,0.0935,4.18
-2026,6,7,Cooking Daniels Little Rice,2.0,704.04,6.0955,0.3815,0.047,6.8375
+2026,6,6,Moore McCaffrican Ladds,4.0,741.4,8.148,0.8565,0.0935,4.1805
+2026,6,7,Cooking Daniels Little Rice,2.0,704.04,6.0955,0.3815,0.047,6.837
 2026,6,8,"Sahit, I don't have kik, stop",0.0,576.02,4.079,0.0315,0.0075,9.457
-2026,6,9,On em Njigbas call me Skattebo,3.0,850.34,7.1335,0.7385,0.1175,4.517
-2026,6,10,Halal Lamb with No Rice Cart,3.0,717.84,6.7805,0.5505,0.054,6.1275
-2026,7,1,The art of losing by Bishop,4.0,883.4200000000001,7.377,0.757,0.0795,4.961
-2026,7,2,Critical Chase Theory,4.0,821.98,6.5625,0.3915,0.0115,6.7955
-2026,7,3,Fumble Prime Factory (RIP PC),4.0,842.9599999999999,6.768,0.5445,0.0425,6.09
-2026,7,4,BowToTheGibber,4.0,982.8600000000001,8.6695,0.961,0.326,2.5545
-2026,7,5,Love Thy Nabers,4.0,864.9200000000001,8.3745,0.923,0.225,3.298
-2026,7,6,Moore McCaffrican Ladds,5.0,862.54,8.2295,0.8795,0.0945,3.961
-2026,7,7,Cooking Daniels Little Rice,2.0,805.3599999999999,5.05,0.1295,0.0105,8.3465
-2026,7,8,"Sahit, I don't have kik, stop",1.0,713.72,4.2075,0.0245,0.0,9.4415
-2026,7,9,On em Njigbas call me Skattebo,4.0,1000.1600000000001,8.2475,0.9335,0.173,3.0525
-2026,7,10,Halal Lamb with No Rice Cart,3.0,804.76,6.514,0.456,0.0375,6.4995
+2026,6,9,On em Njigbas call me Skattebo,3.0,850.34,7.132,0.7385,0.1175,4.5185
+2026,6,10,Halal Lamb with No Rice Cart,3.0,717.84,6.7805,0.5505,0.054,6.128
+2026,7,1,The art of losing by Bishop,4.0,883.4200000000001,7.377,0.757,0.081,4.9635
+2026,7,2,Critical Chase Theory,4.0,821.98,6.5625,0.388,0.01,6.8005
+2026,7,3,Fumble Prime Factory (RIP PC),4.0,842.9599999999999,6.806,0.555,0.0455,6.02
+2026,7,4,BowToTheGibber,4.0,982.8600000000001,8.6695,0.961,0.3245,2.5545
+2026,7,5,Love Thy Nabers,4.0,864.9200000000001,8.3745,0.9225,0.2255,3.2935
+2026,7,6,Moore McCaffrican Ladds,5.0,862.54,8.2295,0.878,0.0935,3.965
+2026,7,7,Cooking Daniels Little Rice,2.0,805.3599999999999,5.05,0.129,0.0105,8.351
+2026,7,8,"Sahit, I don't have kik, stop",1.0,713.72,4.2075,0.0245,0.0,9.444
+2026,7,9,On em Njigbas call me Skattebo,4.0,1000.1600000000001,8.2095,0.93,0.173,3.1025
+2026,7,10,Halal Lamb with No Rice Cart,3.0,804.76,6.514,0.455,0.0365,6.5055
 2026,8,1,The art of losing by Bishop,4.0,958.72,6.5085,0.524,0.039,6.3485
 2026,8,2,Critical Chase Theory,5.0,942.26,7.699,0.7935,0.0455,5.0265
 2026,8,3,Fumble Prime Factory (RIP PC),4.0,940.2599999999999,6.303,0.418,0.0265,6.777
@@ -1279,13 +1279,23 @@ season,as_of_week,team_id,team_name,wins_to_date,points_to_date,sim_wins_mean,pl
 2026,10,8,"Sahit, I don't have kik, stop",2.0,1066.02,3.01,0.0,0.0,9.981
 2026,10,9,On em Njigbas call me Skattebo,6.0,1355.48,8.509,0.9925,0.265,2.363
 2026,10,10,Halal Lamb with No Rice Cart,5.0,1207.3000000000002,7.317,0.7685,0.0705,5.4375
-2026,11,1,The art of losing by Bishop,4.0,1307.0800000000002,5.625,0.2935,0.023,7.349
-2026,11,2,Critical Chase Theory,5.0,1286.56,6.4505,0.409,0.0175,6.931
-2026,11,3,Fumble Prime Factory (RIP PC),5.0,1294.9599999999998,6.037,0.2775,0.0115,7.394
-2026,11,4,BowToTheGibber,7.0,1532.64,9.045,1.0,0.2995,2.5205
-2026,11,5,Love Thy Nabers,6.0,1393.04,7.9035,0.9845,0.2215,3.7145
-2026,11,6,Moore McCaffrican Ladds,9.0,1468.1,10.4935,1.0,0.15,1.618
-2026,11,7,Cooking Daniels Little Rice,5.0,1295.1,6.518,0.5065,0.0205,6.5535
-2026,11,8,"Sahit, I don't have kik, stop",2.0,1165.42,2.772,0.0,0.0,9.9965
-2026,11,9,On em Njigbas call me Skattebo,7.0,1472.54,8.623,1.0,0.213,2.436
-2026,11,10,Halal Lamb with No Rice Cart,5.0,1306.4400000000003,6.5325,0.529,0.0435,6.487
+2026,11,1,The art of losing by Bishop,4.0,1307.0800000000002,5.5935,0.27,0.026,7.4385
+2026,11,2,Critical Chase Theory,5.0,1286.56,6.5455,0.432,0.028,6.83
+2026,11,3,Fumble Prime Factory (RIP PC),5.0,1294.9599999999998,6.0545,0.26,0.009,7.458
+2026,11,4,BowToTheGibber,7.0,1532.64,8.967,1.0,0.1995,2.5315
+2026,11,5,Love Thy Nabers,6.0,1393.04,7.991,0.9885,0.295,3.5775
+2026,11,6,Moore McCaffrican Ladds,9.0,1468.1,10.3915,1.0,0.131,1.648
+2026,11,7,Cooking Daniels Little Rice,5.0,1295.1,6.5965,0.5355,0.0365,6.4695
+2026,11,8,"Sahit, I don't have kik, stop",2.0,1165.42,2.7645,0.0,0.0,9.996
+2026,11,9,On em Njigbas call me Skattebo,7.0,1472.54,8.5615,1.0,0.23,2.52
+2026,11,10,Halal Lamb with No Rice Cart,5.0,1306.4400000000003,6.5345,0.514,0.045,6.531
+2026,12,1,The art of losing by Bishop,5.0,1512.92,6.0965,0.6175,0.0795,6.1395
+2026,12,2,Critical Chase Theory,5.0,1391.1,6.016,0.2325,0.015,7.438
+2026,12,3,Fumble Prime Factory (RIP PC),6.0,1429.6,7.0685,0.7945,0.0485,5.5535
+2026,12,4,BowToTheGibber,8.0,1692.7600000000002,9.0915,1.0,0.1075,2.758
+2026,12,5,Love Thy Nabers,6.0,1499.78,7.2895,0.9565,0.209,4.581
+2026,12,6,Moore McCaffrican Ladds,10.0,1594.6,11.0965,1.0,0.208,1.292
+2026,12,7,Cooking Daniels Little Rice,5.0,1420.3,6.074,0.3145,0.017,7.0315
+2026,12,8,"Sahit, I don't have kik, stop",2.0,1296.56,2.598,0.0,0.0,10.0
+2026,12,9,On em Njigbas call me Skattebo,8.0,1615.06,9.0685,1.0,0.315,1.96
+2026,12,10,Halal Lamb with No Rice Cart,5.0,1389.8600000000004,5.601,0.0845,0.0005,8.2465

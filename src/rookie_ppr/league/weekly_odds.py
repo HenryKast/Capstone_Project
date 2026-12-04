@@ -72,18 +72,25 @@ def completed_weeks(matchups: pd.DataFrame, season: int, reg_weeks: int) -> int:
     """Highest regular-season week that has actually been played.
 
     An upcoming season has a full schedule but no scores, so this returns 0 and
-    the only honest as-of week is the preseason one.
+    the only honest as-of week is the preseason one. A week with only live
+    Thursday/Sunday-morning scoring is not complete: every scheduled matchup
+    must have a score on at least one side.
     """
-    played = matchups[
+    scheduled = matchups[
         (matchups["season"] == season)
         & (matchups["week"] <= reg_weeks)
         & matchups["opp_team_id"].notna()
         & matchups["points"].notna()
         & matchups["opp_points"].notna()
     ]
-    # A scheduled-but-unplayed matchup comes back as 0-0.
-    played = played[(played["points"] > 0) | (played["opp_points"] > 0)]
-    return int(played["week"].max()) if not played.empty else 0
+    if scheduled.empty:
+        return 0
+    scored = (scheduled["points"] > 0) | (scheduled["opp_points"] > 0)
+    complete = []
+    for week, mask in scored.groupby(scheduled["week"]):
+        if bool(mask.all()):
+            complete.append(int(week))
+    return max(complete) if complete else 0
 
 
 def _actual_wins_points(
